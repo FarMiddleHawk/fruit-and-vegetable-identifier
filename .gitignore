@@ -1,0 +1,14 @@
+# Ignore the dataset (it's too big for code repositories)
+dataset/
+
+# Ignore the trained model (it's a large binary file)
+*.h5
+
+# Ignore Python system files
+__pycache__/
+*.pyc
+
+# Ignore testing images
+test_image.jpg
+test_image.jpeg
+test_image.png
