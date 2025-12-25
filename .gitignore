@@ -1,6 +1,3 @@
-# Ignore the dataset (it's too big for code repositories)
-dataset/
-
 # Ignore the trained model (it's a large binary file)
 *.h5
 
@@ -8,7 +5,7 @@ dataset/
 __pycache__/
 *.pyc
 
-# Ignore testing images
-test_image.jpg
-test_image.jpeg
-test_image.png
+# We want to include the dummy dataset and test image for the tutorial
+# So we do NOT ignore them.
+# dataset/
+# test_image.jpg
